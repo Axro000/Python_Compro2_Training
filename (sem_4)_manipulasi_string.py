@@ -41,3 +41,11 @@ print(asal_kota_kode_pos)
 asal_kota_x3 = asal_kota * 3
 
 print(asal_kota_x3)
+
+"""**Escape Characters**"""
+
+print('Dia berkata : "Pergilah!"')
+
+print("Aku menimpali : \"Apa wewenangmu memintaku pergi dari sini?!\"")
+
+print("\\(^_^\\)(/-_-)/")
